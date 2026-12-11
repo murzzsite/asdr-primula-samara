@@ -1,0 +1,40 @@
+{
+  "siteName": "Агентство недвижимости «Примула»",
+  "siteUrl": "https://murzzsite.github.io/asdr-primula-samara",
+  "lang": "ru",
+  "repo": "murzzsite/asdr-primula-samara",
+  "ref": "ZMAREYDG55",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи агентства «Примула» о сделках с недвижимостью, проверке квартир и перепланировке",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Агентство недвижимости «Примула»",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Есть вопрос по недвижимости?",
+  "ctaText": "Напишите задачу в двух словах. Консультация бесплатная.",
+  "ctaButton": "Получить консультацию",
+  "ctaUrl": "/#form",
+  "disclaimer": "",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html",
+    "/voprosy.html",
+    "/privacy.html"
+  ],
+  "indexNowKey": "6cad8dce0698bb72caff148cb67cadfe",
+  "previewSecret": "9a60f26c970c6dd8",
+  "theme": {
+    "accent": "var(--mk-accent)",
+    "bg": "var(--bg)",
+    "ink": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--line)",
+    "accent-soft": "color-mix(in srgb, var(--mk-accent) 10%, #ffffff)"
+  }
+}

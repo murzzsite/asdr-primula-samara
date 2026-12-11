@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /asdr-primula-samara/blog/preview/
 
 Sitemap: https://murzzsite.github.io/asdr-primula-samara/sitemap.xml
