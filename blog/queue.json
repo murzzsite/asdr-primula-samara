@@ -1,24 +1,20 @@
 {
   "site": "https://murzzsite.github.io/asdr-primula-samara",
   "updated": "2026-12-11",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "kak-uzakonit-pereplanirovku-v-samare",
-      "path": "articles/kak-uzakonit-pereplanirovku-v-samare.md",
       "title": "Как узаконить перепланировку квартиры",
-      "description": "Что считается перепланировкой, что нельзя согласовать, какой порядок до и после работ и что делать, если стены уже передвинул прежний хозяин.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://murzzsite.github.io/asdr-primula-samara/blog/preview/eefe2729cd27/kak-uzakonit-pereplanirovku-v-samare/"
-    },
-    {
-      "slug": "proverka-kvartiry-pered-pokupkoy",
-      "path": "articles/proverka-kvartiry-pered-pokupkoy.md",
-      "title": "Как проверить квартиру и продавца перед покупкой",
-      "description": "Что проверить до задатка: выписку из ЕГРН, продавца, долги, банкротство, согласие супруга и перепланировку. Простой порядок и список документов.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://murzzsite.github.io/asdr-primula-samara/blog/preview/93ec74a288cf/proverka-kvartiry-pered-pokupkoy/"
+      "date": "2026-12-18"
     }
   ],
-  "scheduled": [],
-  "published": []
+  "published": [
+    {
+      "slug": "proverka-kvartiry-pered-pokupkoy",
+      "title": "Как проверить квартиру и продавца перед покупкой",
+      "url": "https://murzzsite.github.io/asdr-primula-samara/blog/proverka-kvartiry-pered-pokupkoy/",
+      "date": "2026-12-11"
+    }
+  ]
 }
