@@ -1,7 +1,24 @@
 {
   "site": "https://murzzsite.github.io/asdr-primula-samara",
-  "updated": "2026-12-13",
-  "awaiting": [],
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "proverka-zemelnogo-uchastka-pered-pokupkoy",
+      "path": "articles/proverka-zemelnogo-uchastka-pered-pokupkoy.md",
+      "title": "Как проверить земельный участок до того, как платить",
+      "description": "Что проверить до оплаты участка: собственника, границы, назначение земли, ограничения, долги и подъезд. Самара и другие регионы.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/asdr-primula-samara/blog/preview/1971e072ba01/proverka-zemelnogo-uchastka-pered-pokupkoy/"
+    },
+    {
+      "slug": "torgi-po-bankrotstvu-nedvizhimost",
+      "path": "articles/torgi-po-bankrotstvu-nedvizhimost.md",
+      "title": "Недвижимость на торгах по банкротству: что проверить",
+      "description": "Как купить квартиру, дом или участок на торгах по банкротству: что изучить до заявки, какие бывают риски и где нужен юрист.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/asdr-primula-samara/blog/preview/b084c021e4b9/torgi-po-bankrotstvu-nedvizhimost/"
+    }
+  ],
   "scheduled": [
     {
       "slug": "kak-uzakonit-pereplanirovku-v-samare",
