@@ -3,14 +3,6 @@
   "updated": "2026-12-15",
   "awaiting": [
     {
-      "slug": "proverka-zemelnogo-uchastka-pered-pokupkoy",
-      "path": "articles/proverka-zemelnogo-uchastka-pered-pokupkoy.md",
-      "title": "Как проверить земельный участок до того, как платить",
-      "description": "Что проверить до оплаты участка: собственника, границы, назначение земли, ограничения, долги и подъезд. Самара и другие регионы.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://murzzsite.github.io/asdr-primula-samara/blog/preview/1971e072ba01/proverka-zemelnogo-uchastka-pered-pokupkoy/"
-    },
-    {
       "slug": "torgi-po-bankrotstvu-nedvizhimost",
       "path": "articles/torgi-po-bankrotstvu-nedvizhimost.md",
       "title": "Недвижимость на торгах по банкротству: что проверить",
@@ -24,6 +16,11 @@
       "slug": "kak-uzakonit-pereplanirovku-v-samare",
       "title": "Как узаконить перепланировку квартиры",
       "date": "2026-12-18"
+    },
+    {
+      "slug": "proverka-zemelnogo-uchastka-pered-pokupkoy",
+      "title": "Как проверить земельный участок до того, как платить",
+      "date": "2026-12-25"
     }
   ],
   "published": [
