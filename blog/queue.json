@@ -1,13 +1,8 @@
 {
   "site": "https://murzzsite.github.io/asdr-primula-samara",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "kak-uzakonit-pereplanirovku-v-samare",
-      "title": "Как узаконить перепланировку квартиры",
-      "date": "2026-12-18"
-    },
     {
       "slug": "proverka-zemelnogo-uchastka-pered-pokupkoy",
       "title": "Как проверить земельный участок до того, как платить",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "kak-uzakonit-pereplanirovku-v-samare",
+      "title": "Как узаконить перепланировку квартиры",
+      "url": "https://murzzsite.github.io/asdr-primula-samara/blog/kak-uzakonit-pereplanirovku-v-samare/",
+      "date": "2026-12-18"
+    },
     {
       "slug": "proverka-kvartiry-pered-pokupkoy",
       "title": "Как проверить квартиру и продавца перед покупкой",
