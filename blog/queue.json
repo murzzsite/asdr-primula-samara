@@ -1,17 +1,13 @@
 {
   "site": "https://murzzsite.github.io/asdr-primula-samara",
   "updated": "2026-12-23",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "kak-podgotovit-zapros-na-podbor-kvartiry",
-      "path": "articles/kak-podgotovit-zapros-na-podbor-kvartiry.md",
       "title": "Как подготовить запрос на подбор квартиры",
-      "description": "Подбор экономит время, когда у специалиста есть ясные критерии. Лучше заранее записать свои условия, чем пересматривать каждый новый вариант с самого начала.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://murzzsite.github.io/asdr-primula-samara/blog/preview/ea3a1e0dd7ee/kak-podgotovit-zapros-na-podbor-kvartiry/"
-    }
-  ],
-  "scheduled": [
+      "date": "2027-01-08"
+    },
     {
       "slug": "proverka-zemelnogo-uchastka-pered-pokupkoy",
       "title": "Как проверить земельный участок до того, как платить",
