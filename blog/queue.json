@@ -3,14 +3,6 @@
   "updated": "2026-12-24",
   "awaiting": [
     {
-      "slug": "ny2027-03",
-      "path": "articles/ny2027-03.md",
-      "title": "Как подготовить квартиру к продаже",
-      "description": "Соберите характеристики, актуальные фото и перечень вопросов для обсуждения.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://murzzsite.github.io/asdr-primula-samara/blog/preview/d7f86dcc9790/ny2027-03/"
-    },
-    {
       "slug": "ny2027-04",
       "path": "articles/ny2027-04.md",
       "title": "Выбор района для семьи",
@@ -66,6 +58,11 @@
       "slug": "ny2027-02",
       "title": "Что сравнить при выборе двух квартир",
       "date": "2027-01-14"
+    },
+    {
+      "slug": "ny2027-03",
+      "title": "Как подготовить квартиру к продаже",
+      "date": "2027-01-17"
     },
     {
       "slug": "proverka-zemelnogo-uchastka-pered-pokupkoy",
