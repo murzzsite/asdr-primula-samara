@@ -1,15 +1,7 @@
 {
   "site": "https://murzzsite.github.io/asdr-primula-samara",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "awaiting": [
-    {
-      "slug": "ny2027-01",
-      "path": "articles/ny2027-01.md",
-      "title": "Как подготовить запрос на подбор квартиры",
-      "description": "Укажите бюджет, районы, количество комнат, сроки и обязательные требования.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://murzzsite.github.io/asdr-primula-samara/blog/preview/a3f7e6caf747/ny2027-01/"
-    },
     {
       "slug": "ny2027-02",
       "path": "articles/ny2027-02.md",
@@ -72,6 +64,11 @@
       "slug": "kak-podgotovit-zapros-na-podbor-kvartiry",
       "title": "Как подготовить запрос на подбор квартиры",
       "date": "2027-01-08"
+    },
+    {
+      "slug": "ny2027-01",
+      "title": "Как подготовить запрос на подбор квартиры",
+      "date": "2027-01-11"
     },
     {
       "slug": "proverka-zemelnogo-uchastka-pered-pokupkoy",
