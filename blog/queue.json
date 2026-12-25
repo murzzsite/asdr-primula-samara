@@ -1,6 +1,6 @@
 {
   "site": "https://murzzsite.github.io/asdr-primula-samara",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "awaiting": [],
   "scheduled": [
     {
@@ -49,17 +49,18 @@
       "date": "2027-02-01"
     },
     {
-      "slug": "proverka-zemelnogo-uchastka-pered-pokupkoy",
-      "title": "Как проверить земельный участок до того, как платить",
-      "date": "2026-12-25"
-    },
-    {
       "slug": "torgi-po-bankrotstvu-nedvizhimost",
       "title": "Недвижимость на торгах по банкротству: что проверить",
       "date": "2027-01-01"
     }
   ],
   "published": [
+    {
+      "slug": "proverka-zemelnogo-uchastka-pered-pokupkoy",
+      "title": "Как проверить земельный участок до того, как платить",
+      "url": "https://murzzsite.github.io/asdr-primula-samara/blog/proverka-zemelnogo-uchastka-pered-pokupkoy/",
+      "date": "2026-12-25"
+    },
     {
       "slug": "kak-uzakonit-pereplanirovku-v-samare",
       "title": "Как узаконить перепланировку квартиры",
