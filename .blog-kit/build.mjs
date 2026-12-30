@@ -139,7 +139,69 @@ function loadChrome() {
 loadChrome();
 const theme = CFG.theme || {};
 
+// Use each published article’s cover unless the author supplied a separate image.
+const LINK_COVERS = {
+  "/blog/": [
+    "share-ecf680e592f9.png",
+    "Покупка и продажа недвижимости"
+  ],
+  "/blog/proverka-zemelnogo-uchastka-pered-pokupkoy/": [
+    "share-998c6bcf0c0d.png",
+    "Как проверить земельный участок до того, как платить"
+  ],
+  "/blog/kak-uzakonit-pereplanirovku-v-samare/": [
+    "share-8b5485de92d7.png",
+    "Как узаконить перепланировку квартиры"
+  ],
+  "/blog/proverka-kvartiry-pered-pokupkoy/": [
+    "share-0c3325c18d05.png",
+    "Как проверить квартиру и продавца перед покупкой"
+  ],
+  "/blog/kak-podgotovit-zapros-na-podbor-kvartiry/": [
+    "share-38866968db3f.png",
+    "Как подготовить запрос на подбор квартиры"
+  ],
+  "/blog/ny2027-01/": [
+    "share-67e7df846b70.png",
+    "Что написать агенту о квартире, которую вы ищете"
+  ],
+  "/blog/ny2027-02/": [
+    "share-ccd1b84acb75.png",
+    "Что сравнить при выборе двух квартир"
+  ],
+  "/blog/ny2027-03/": [
+    "share-00f710a6613c.png",
+    "Как подготовить квартиру к продаже"
+  ],
+  "/blog/ny2027-04/": [
+    "share-4db5a20b476a.png",
+    "Выбор района для семьи"
+  ],
+  "/blog/ny2027-05/": [
+    "share-6f7605f79e23.png",
+    "Что спросить перед просмотром жилья"
+  ],
+  "/blog/ny2027-06/": [
+    "share-3a6226ad9e4a.png",
+    "Как организовать поиск по сроку переезда"
+  ],
+  "/blog/ny2027-07/": [
+    "share-0d30996abafd.png",
+    "Как не потеряться в списке предложений"
+  ],
+  "/blog/ny2027-08/": [
+    "share-03aeee5adce2.png",
+    "План поиска недвижимости в январе"
+  ],
+  "/blog/torgi-po-bankrotstvu-nedvizhimost/": [
+    "share-cc96794b14bc.png",
+    "Что проверить перед торгами по банкротству"
+  ]
+};
 function page({ title, description, canonical, robots, ogImage, ogType = 'website', body, jsonld = [], bodyClass = '' }) {
+  const previewOnly = (robots || "").includes("noindex");
+  const cover = !ogImage && !previewOnly && canonical && canonical.startsWith(SITE + "/blog/")
+    ? (LINK_COVERS[canonical.slice(SITE.length)] || LINK_COVERS["/blog/"]) : null;
   return `<!DOCTYPE html>
 <html lang="${CFG.lang || 'ru'}">
 <head>
@@ -154,7 +216,10 @@ function page({ title, description, canonical, robots, ogImage, ogType = 'websit
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:locale" content="ru_RU">
-${ogImage ? `<meta property="og:image" content="${ogImage}">` : ''}
+${ogImage ? `<meta property="og:image" content="${ogImage}">` : cover ? `<meta property="og:image" content="${SITE}/images/blog-covers/${cover[0]}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(cover[1])}">` : ''}
 <link rel="alternate" type="application/rss+xml" title="${esc(CFG.siteName)} — блог" href="${SITE}/feed.xml">
 ${themeColor}
 ${headLinks}
